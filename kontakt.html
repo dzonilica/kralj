@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="sr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Kontakt — KRALJ Lounge & Bar · Kragujevac</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Italiana&family=Manrope:wght@200;300;400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav scrolled" id="nav">
+  <a href="Kralj%20Lounge%20&amp;%20Bar.html" class="nav-mark">
+    <span class="nav-logo"><img src="assets/logo.jpg" alt=""></span>
+    <span class="nav-wm">KRALJ</span>
+  </a>
+  <div class="nav-links">
+    <a href="Kralj%20Lounge%20&amp;%20Bar.html#parties">Žurke</a>
+    <a href="trenuci.html">Trenuci</a>
+    <a href="Kralj%20Lounge%20&amp;%20Bar.html#prostor">Prostor</a>
+    <a href="Kralj%20Lounge%20&amp;%20Bar.html#iskustvo">Iskustvo</a>
+    <a href="kontakt.html">Kontakt</a>
+  </div>
+  <a href="tel:063180566" class="nav-cta">Rezerviši sto</a>
+</nav>
+
+<!-- KONTAKT -->
+<section id="kontakt" style="padding-top:160px">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="head-row">
+        <div style="display:grid;gap:24px">
+          <div class="section-eyebrow"><span class="num">♛ —</span><span>Kontakt</span><span class="l"></span></div>
+          <h2 class="section-title">Posetite <em>Kralja</em></h2>
+        </div>
+        <p class="section-lede">U srcu Kragujevca, otvoreni svake večeri. Za rezervaciju stola ili lože — najbrže je pozivom na <strong style="color:var(--forest);font-weight:500">063 180 566</strong>.</p>
+      </div>
+    </div>
+
+    <div class="kontakt-wrap">
+      <aside class="rez-info reveal">
+        <div class="row">
+          <div class="icn"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6-7-12a7 7 0 1 1 14 0c0 6-7 12-7 12z"/><circle cx="12" cy="9" r="2.4"/></svg></div>
+          <div><div class="lab">Lokacija</div><div class="val">Centar Kragujevca<small>Knez Mihailova bb · 34000 Kragujevac</small></div></div>
+        </div>
+        <div class="row">
+          <div class="icn"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+          <div><div class="lab">Radno vreme</div><div class="val">Pon — Čet · 18:00 — 01:00<small>Pet — Sub · 18:00 — 04:00 · Ned · 18:00 — 02:00</small></div></div>
+        </div>
+        <div class="row">
+          <div class="icn"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.95.37 1.88.72 2.77a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.31-1.31a2 2 0 0 1 2.11-.45c.89.35 1.82.59 2.77.72A2 2 0 0 1 22 16.92z"/></svg></div>
+          <div><div class="lab">Telefon · Rezervacije</div><div class="val"><a href="tel:063180566">063 <em>180 566</em></a></div></div>
+        </div>
+        <div class="row">
+          <div class="icn"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div>
+          <div><div class="lab">Email</div><div class="val"><a href="mailto:rezervacije@kralj.rs" style="font-size:20px">rezervacije@kralj.rs</a></div></div>
+        </div>
+      </aside>
+
+      <div class="kontakt-right">
+        <div class="k-call reveal" id="rezervacije">
+          <div class="lab">Rezervacije</div>
+          <a href="tel:063180566" class="num">063 <em>180 566</em></a>
+          <p>Stolove i lože rezervišemo telefonom — pozovite i potvrdićemo vaše veče odmah.</p>
+          <a href="tel:063180566" class="btn solid-light">Pozovi za rezervaciju <span class="arr">→</span></a>
+        </div>
+
+        <form class="rez-form reveal delay-1" onsubmit="event.preventDefault(); this.querySelector('.confirm').style.display='block'; this.querySelector('.submit-row').style.display='none';">
+          <div class="form-eyebrow">— Pošaljite poruku</div>
+          <h3 class="form-title">Pitanje ili <em>poruka</em></h3>
+          <div class="field-row full">
+            <div class="field"><label>Ime i prezime</label><input type="text" placeholder="Marko Petrović" required></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label>Telefon</label><input type="tel" placeholder="06x xxx xxxx" required></div>
+            <div class="field"><label>Email (opciono)</label><input type="email" placeholder="vi@email.com"></div>
+          </div>
+          <div class="field-row full">
+            <div class="field"><label>Poruka</label><textarea placeholder="Vaše pitanje ili poseban zahtev..."></textarea></div>
+          </div>
+          <div class="submit-row">
+            <p class="note">Za rezervacije je najbrži poziv na <a href="tel:063180566" style="color:var(--gold)">063 180 566</a>. Na poruke odgovaramo u toku radnog vremena.</p>
+            <button type="submit" class="btn">Pošalji <span class="arr">→</span></button>
+          </div>
+          <div class="confirm" style="display:none;text-align:center;padding:24px 0">
+            <div style="font-family:var(--display);font-size:32px;color:var(--gold);margin-bottom:8px">Hvala — poruka je poslata.</div>
+            <p style="font-family:var(--serif);font-style:italic;color:var(--mute);font-size:18px">Javićemo vam se u najkraćem roku. Za hitne rezervacije pozovite 063 180 566.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<section style="padding-top:0">
+  <div class="container">
+    <div class="k-map reveal">
+      <iframe src="https://maps.google.com/maps?q=Kralj%20Lounge%20%26%20Bar%2C%20Kragujevac&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa — Kralj Lounge &amp; Bar, Kragujevac"></iframe>
+    </div>
+    <div class="gal-foot reveal" style="margin-top:24px">
+      <div class="ig">Centar Kragujevca · Knez Mihailova bb</div>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Kralj%20Lounge%20Bar%20Kragujevac" target="_blank" rel="noopener" class="btn ghost">Otvori u Google Maps <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="foot-brand">
+      <div class="foot-mark">
+        <span class="foot-logo"><img src="assets/logo.jpg" alt=""></span>
+        <span class="foot-wm">KRALJ</span>
+      </div>
+      <p class="foot-tag">Lounge &amp; Bar od 2018. godine — palata noćnog života u srcu Kragujevca, gde se svako veče oblači u nešto svečano.</p>
+      <div class="foot-socials">
+        <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="#" aria-label="TikTok"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 4v12a3 3 0 1 1-3-3"/><path d="M15 4c0 3 2 5 5 5"/><path d="M15 4v8"/></svg></a>
+        <a href="tel:063180566" aria-label="Telefon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.95.37 1.88.72 2.77a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.31-1.31a2 2 0 0 1 2.11-.45c.89.35 1.82.59 2.77.72A2 2 0 0 1 22 16.92z"/></svg></a>
+      </div>
+    </div>
+    <div class="foot-col">
+      <h5>Navigacija</h5>
+      <ul>
+        <li><a href="Kralj%20Lounge%20&amp;%20Bar.html#parties">Žurke nedelje</a></li>
+        <li><a href="trenuci.html">Trenuci</a></li>
+        <li><a href="Kralj%20Lounge%20&amp;%20Bar.html#prostor">Prostor</a></li>
+        <li><a href="Kralj%20Lounge%20&amp;%20Bar.html#iskustvo">Iskustvo</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h5>Radno vreme</h5>
+      <div class="foot-hours">
+        <span class="d">Pon — Čet</span><span>18:00 — 01:00</span>
+        <span class="d">Pet — Sub</span><span>18:00 — 04:00</span>
+        <span class="d">Nedelja</span><span>18:00 — 02:00</span>
+      </div>
+    </div>
+    <div class="foot-col">
+      <h5>Kontakt</h5>
+      <ul>
+        <li>Knez Mihailova bb</li>
+        <li>34000 Kragujevac, Srbija</li>
+        <li><a href="tel:063180566">063 180 566</a></li>
+        <li><a href="mailto:rezervacije@kralj.rs">rezervacije@kralj.rs</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2018 — 2026 · Kralj Lounge &amp; Bar</span>
+    <span>Made with ♛ in Kragujevac</span>
+    <span>Privatnost · Uslovi</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="sr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>KRALJ — Lounge & Bar · Kragujevac</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Italiana&family=Manrope:wght@200;300;400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader" aria-hidden="true">
+  <div class="ld-stage">
+    <div class="ld-mark">
+      <svg class="ld-ring" viewBox="0 0 180 180" aria-hidden="true"><circle cx="90" cy="90" r="90"/></svg>
+      <svg class="ld-ring inner" viewBox="0 0 180 180" aria-hidden="true"><circle cx="90" cy="90" r="70"/></svg>
+      <div class="ld-crown">
+        <svg viewBox="0 0 100 100">
+          <path class="ln" d="M14 70 L22 38 L34 56 L42 28 L50 50 L58 28 L66 56 L78 38 L86 70 Z"/>
+          <path class="ln" d="M14 72 L86 72 L84 82 L16 82 Z"/>
+          <circle class="pt" cx="22" cy="38" r="2.5"/>
+          <circle class="pt" cx="42" cy="28" r="2.5"/>
+          <circle class="pt" cx="58" cy="28" r="2.5"/>
+          <circle class="pt" cx="78" cy="38" r="2.5"/>
+          <circle class="pt" cx="50" cy="50" r="3"/>
+          <rect class="pt" x="34" y="74" width="4" height="6"/>
+          <rect class="pt" x="48" y="74" width="4" height="6"/>
+          <rect class="pt" x="62" y="74" width="4" height="6"/>
+        </svg>
+      </div>
+      <div class="ld-logo"><img src="assets/logo.jpg" alt="Kralj logo"></div>
+    </div>
+    <div class="ld-word"><span>K</span><span>R</span><span>A</span><span>L</span><span>J</span></div>
+    <div class="ld-tag"><span class="l"></span><span>Lounge &amp; Bar · Kragujevac</span><span class="l"></span></div>
+    <div class="ld-progress"></div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <a href="#top" class="nav-mark">
+    <span class="nav-logo"><img src="assets/logo.jpg" alt=""></span>
+    <span class="nav-wm">KRALJ</span>
+  </a>
+  <div class="nav-links">
+    <a href="#parties">Žurke</a>
+    <a href="trenuci.html">Trenuci</a>
+    <a href="#prostor">Prostor</a>
+    <a href="#iskustvo">Iskustvo</a>
+    <a href="kontakt.html">Kontakt</a>
+  </div>
+  <a href="#rezervacije" class="nav-cta">Rezerviši sto</a>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-eyebrow"><span class="l"></span><span>Est. 2018 · Kragujevac</span></div>
+      <h1 class="hero-title">Kralj<em>.</em></h1>
+      <p class="hero-sub">Lounge i bar u srcu Kragujevca — mesto gde se večeri oblače u baršun, a koktel uvek dolazi sa krunom.</p>
+      <span class="hero-rule"></span>
+      <div class="hero-actions">
+        <a href="#parties" class="btn">Žurke nedelje <span class="arr">→</span></a>
+        <a href="#rezervacije" class="btn ghost">Rezerviši sto</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-portrait">
+        <span class="live"><span class="pd"></span>Otvoreno noćas</span>
+        <video autoplay muted loop playsinline preload="auto" poster="assets/party-crowd.webp">
+          <source src="assets/party-1.mp4" type="video/mp4">
+        </video>
+        <div class="pcap">
+          <div>
+            <div class="tt">Subota uveče</div>
+            <div>· Live u Kralju</div>
+          </div>
+          <div>23:00 — 04:00</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-foot">
+    <span>♛ &nbsp; <strong>Petak &amp; Subota</strong> &nbsp; · &nbsp; DJ Set do 04:00</span>
+    <span>Knez Mihailova bb · 34000 Kragujevac</span>
+    <span>063 <strong>180 566</strong></span>
+  </div>
+</header>
+
+<!-- PARTIES -->
+<section id="parties" class="dark">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="head-row">
+        <div style="display:grid;gap:24px">
+          <div class="section-eyebrow"><span class="num">I —</span><span>Program nedelje</span><span class="l"></span></div>
+          <h2 class="section-title">Žurke <em>ove nedelje</em></h2>
+          <p class="section-lede">Svake noći nova kruna. Otvorite kalendar, izaberite svoje veče i zauzmite sto pre nego što ga zauzme neko drugi.</p>
+        </div>
+        <div class="week-toggle" role="tablist">
+          <button class="active" data-week="ova">Ova nedelja</button>
+          <button data-week="sledeca">Sledeća</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="parties-grid">
+      <article class="feat reveal">
+        <div class="feat-badge">
+          <div class="day">SUB</div>
+          <div class="num">23</div>
+          <div class="mon">Maj</div>
+        </div>
+        <div class="vid">
+          <video autoplay muted loop playsinline preload="metadata"><source src="assets/party-2.mp4" type="video/mp4"></video>
+        </div>
+        <div class="feat-body">
+          <div class="feat-tag">♛ Glavni događaj</div>
+          <div class="feat-meta"><span>Subota · 23:00</span><span class="sep"></span><span>House · RnB</span><span class="sep"></span><span>21+</span></div>
+          <h3 class="feat-title">Night of <em>Kings</em></h3>
+          <p class="feat-sub">Glavni klupski event nedelje. Dvojni DJ set, kompletna bina, baršun stolovi sa pogledom na podijum.</p>
+          <div class="feat-row">
+            <div class="feat-lineup"><span class="label">Line-up</span><span class="names">DJ MARKO · GUEST: ANJA Đ.</span></div>
+            <a href="#rezervacije" class="btn solid-light">Rezerviši VIP <span class="arr">→</span></a>
+          </div>
+        </div>
+      </article>
+
+      <div class="party-list" id="party-list">
+        <a href="#rezervacije" class="party-card reveal delay-1">
+          <div class="pc-date"><div class="d">Sre</div><div class="n">20</div><div class="m">Maj</div></div>
+          <div class="pc-body"><div class="name">Industry <em>Night</em></div>
+            <div class="tags"><span><span class="dt"></span>Open Bar 22h</span><span><span class="dt"></span>Hospitality</span></div></div>
+          <div class="pc-arrow">→</div>
+        </a>
+        <a href="#rezervacije" class="party-card reveal delay-2">
+          <div class="pc-date"><div class="d">Čet</div><div class="n">21</div><div class="m">Maj</div></div>
+          <div class="pc-body"><div class="name">Trap &amp; <em>Soul</em></div>
+            <div class="tags"><span><span class="dt"></span>DJ Vuk Stojanović</span><span><span class="dt"></span>23:00</span></div></div>
+          <div class="pc-arrow">→</div>
+        </a>
+        <a href="#rezervacije" class="party-card reveal delay-3">
+          <div class="pc-date"><div class="d">Pet</div><div class="n">22</div><div class="m">Maj</div></div>
+          <div class="pc-body"><div class="name">Latino <em>Royale</em></div>
+            <div class="tags"><span><span class="dt"></span>Live perkusije</span><span><span class="dt"></span>Reggaeton · Salsa</span></div></div>
+          <div class="pc-arrow">→</div>
+        </a>
+        <a href="#rezervacije" class="party-card reveal delay-4">
+          <div class="pc-date"><div class="d">Ned</div><div class="n">24</div><div class="m">Maj</div></div>
+          <div class="pc-body"><div class="name">Acoustic <em>Throne</em></div>
+            <div class="tags"><span><span class="dt"></span>Live bend</span><span><span class="dt"></span>21:00 — 01:00</span></div></div>
+          <div class="pc-arrow">→</div>
+        </a>
+      </div>
+    </div>
+
+    <div class="parties-foot reveal">
+      <p class="note">— Ulaz uz rezervaciju i listu. Dress code: smart elegant.</p>
+      <a href="#rezervacije" class="btn outline-light">Pogledaj ceo program <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO GALLERY / TRENUCI -->
+<section id="trenuci">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="head-row">
+        <div style="display:grid;gap:24px">
+          <div class="section-eyebrow"><span class="num">II —</span><span>Trenuci uživo</span><span class="l"></span></div>
+          <h2 class="section-title">Iz <em>kraljevih</em> noći</h2>
+        </div>
+        <p class="section-lede">Pet kratkih kadrova — onoliko koliko je potrebno da osetite kako Kralj zvuči, izgleda i miriše posle ponoći.</p>
+      </div>
+    </div>
+
+    <div class="reel-row">
+      <div class="reel reveal">
+        <video src="assets/party-1.mp4" autoplay muted loop playsinline preload="metadata"></video>
+        <button class="reel-mute" aria-label="Uključi zvuk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M16 9l4 6M20 9l-4 6"/></svg></button>
+        <div class="reel-cap"><div class="nm">Night of Kings</div><div class="dt">SUB · 22.02</div></div>
+      </div>
+      <div class="reel reveal delay-1">
+        <video src="assets/party-2.mp4" autoplay muted loop playsinline preload="metadata"></video>
+        <button class="reel-mute" aria-label="Uključi zvuk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M16 9l4 6M20 9l-4 6"/></svg></button>
+        <div class="reel-cap"><div class="nm">Latino Royale</div><div class="dt">PET · 14.02</div></div>
+      </div>
+      <div class="reel reveal delay-2">
+        <video src="assets/party-3.mp4" autoplay muted loop playsinline preload="metadata"></video>
+        <button class="reel-mute" aria-label="Uključi zvuk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M16 9l4 6M20 9l-4 6"/></svg></button>
+        <div class="reel-cap"><div class="nm">RnB Throne</div><div class="dt">ČET · 13.02</div></div>
+      </div>
+      <div class="reel reveal delay-3">
+        <video src="assets/party-4.mp4" autoplay muted loop playsinline preload="metadata"></video>
+        <button class="reel-mute" aria-label="Uključi zvuk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M16 9l4 6M20 9l-4 6"/></svg></button>
+        <div class="reel-cap"><div class="nm">House Crown</div><div class="dt">SUB · 08.02</div></div>
+      </div>
+      <div class="reel reveal delay-4">
+        <video src="assets/party-5.mp4" autoplay muted loop playsinline preload="metadata"></video>
+        <button class="reel-mute" aria-label="Uključi zvuk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M16 9l4 6M20 9l-4 6"/></svg></button>
+        <div class="reel-cap"><div class="nm">Crown Anniversary</div><div class="dt">SUB · 01.02</div></div>
+      </div>
+    </div>
+
+    <div class="trenuci-foot reveal">
+      <div class="ig">Više trenutaka · <a href="#">@kralj.lounge</a></div>
+      <a href="trenuci.html" class="btn">Pogledaj galeriju <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- PROSTOR -->
+<section id="prostor" class="dark">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="head-row">
+        <div style="display:grid;gap:24px">
+          <div class="section-eyebrow"><span class="num">III —</span><span>Prostor</span><span class="l"></span></div>
+          <h2 class="section-title">Pet zona, <em>jedna kruna</em></h2>
+        </div>
+        <p class="section-lede">Od dnevnog espressa pod heksagonalnim svetlima do bine za noćne kraljeve — Kralj je sazidan kao palata na više nivoa.</p>
+      </div>
+    </div>
+
+    <div class="atmo-grid">
+      <div class="atmo-cell c-1 reveal"><img src="assets/space-ceiling.webp" alt="Glavna sala"><div class="atmo-cap"><div class="ttl">Glavna sala</div><div class="num">01</div></div></div>
+      <div class="atmo-cell c-2 reveal delay-1"><img src="assets/space-bar.jpg" alt="Bar"><div class="atmo-cap"><div class="ttl">Bar &amp; Vine</div><div class="num">02</div></div></div>
+      <div class="atmo-cell c-3 reveal delay-2"><img src="assets/space-stairs.jpg" alt="Galerija"><div class="atmo-cap"><div class="ttl">Galerija</div><div class="num">03</div></div></div>
+      <div class="atmo-cell c-4 reveal"><img src="assets/party-crowd.webp" alt="Podijum"><div class="atmo-cap"><div class="ttl">Podijum</div><div class="num">04</div></div></div>
+      <div class="atmo-cell c-5 reveal delay-1"><img src="assets/exterior-night.webp" alt="Ulaz"><div class="atmo-cap"><div class="ttl">Ulaz</div><div class="num">05</div></div></div>
+      <div class="atmo-cell c-6 reveal delay-2"><img src="assets/space-ceiling.webp" alt="Lože"><div class="atmo-cap"><div class="ttl">VIP Lože</div><div class="num">06</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="iskustvo">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="head-row">
+        <div style="display:grid;gap:24px">
+          <div class="section-eyebrow"><span class="num">IV —</span><span>Iskustvo</span><span class="l"></span></div>
+          <h2 class="section-title">Više od <em>pića</em></h2>
+        </div>
+        <p class="section-lede">Svako veče se rituala drži kao engleski klub: dočekani ste na ulazu, ispraćeni na sto, čaše se ne prazne same.</p>
+      </div>
+    </div>
+
+    <div class="isk-grid">
+      <div class="isk reveal">
+        <div class="num">— 01</div>
+        <div class="glyph"><svg viewBox="0 0 48 48"><path d="M12 8 L36 8 L34 24 Q34 30 24 32 Q14 30 14 24 Z M24 32 L24 40 M16 40 L32 40"/></svg></div>
+        <h4>Signature <em>cocktails</em></h4>
+        <p>Autorska karta pića koja menja sezone. Pitajte za Krunisanje.</p>
+      </div>
+      <div class="isk reveal delay-1">
+        <div class="num">— 02</div>
+        <div class="glyph"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="14"/><path d="M24 10 L24 6 M24 42 L24 38 M10 24 L6 24 M42 24 L38 24"/><circle cx="24" cy="24" r="4"/></svg></div>
+        <h4>Live <em>DJ bina</em></h4>
+        <p>Rezident i gostujući DJ se smenjuju do tri ujutru, bez praznog hoda.</p>
+      </div>
+      <div class="isk reveal delay-2">
+        <div class="num">— 03</div>
+        <div class="glyph"><svg viewBox="0 0 48 48"><rect x="8" y="14" width="32" height="22" rx="2"/><path d="M8 22 L40 22 M24 14 L24 36"/></svg></div>
+        <h4>VIP <em>stolovi</em></h4>
+        <p>Privatne lože sa pogledom na podijum, sopstveni konobar i bottle service.</p>
+      </div>
+      <div class="isk reveal delay-3">
+        <div class="num">— 04</div>
+        <div class="glyph"><svg viewBox="0 0 48 48"><path d="M10 36 L24 8 L38 36 Z M16 28 L32 28"/></svg></div>
+        <h4>Privatni <em>eventi</em></h4>
+        <p>Rođendani, proslave, korporativne večeri — ceo prostor ili odabrana zona.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REZERVACIJE -->
+<section id="rezervacije">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="head-row">
+        <div style="display:grid;gap:24px">
+          <div class="section-eyebrow"><span class="num">V —</span><span>Rezervacije</span><span class="l"></span></div>
+          <h2 class="section-title">Zauzmite <em>presto</em></h2>
+        </div>
+        <p class="section-lede">VIP stolovi i lože su limitirani. Pošaljite zahtev i ekipa će vas kontaktirati u roku od jednog sata.</p>
+      </div>
+    </div>
+
+    <div class="rez-wrap">
+      <aside class="rez-info reveal">
+        <div class="row">
+          <div class="icn"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6-7-12a7 7 0 1 1 14 0c0 6-7 12-7 12z"/><circle cx="12" cy="9" r="2.4"/></svg></div>
+          <div><div class="lab">Lokacija</div><div class="val">Centar Kragujevca<small>Knez Mihailova bb</small></div></div>
+        </div>
+        <div class="row">
+          <div class="icn"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+          <div><div class="lab">Radno vreme</div><div class="val">Pon — Čet · 18:00 — 01:00<small>Pet — Sub · 18:00 — 04:00 · Ned · 18:00 — 02:00</small></div></div>
+        </div>
+        <div class="row">
+          <div class="icn"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.86 19.86 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.95.37 1.88.72 2.77a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.31-1.31a2 2 0 0 1 2.11-.45c.89.35 1.82.59 2.77.72A2 2 0 0 1 22 16.92z"/></svg></div>
+          <div><div class="lab">Kontakt</div><div class="val">063 <em>180 566</em><small>rezervacije@kralj.rs</small></div></div>
+        </div>
+        <div class="row">
+          <div class="icn"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.8 5.5 21l2-7.5L2 9h7z"/></svg></div>
+          <div><div class="lab">Dress code</div><div class="val">Smart elegant<small>21+ posle 22:00</small></div></div>
+        </div>
+      </aside>
+
+      <form class="rez-form reveal delay-1" onsubmit="event.preventDefault(); this.querySelector('.confirm').style.display='block'; this.querySelector('.submit-row').style.display='none';">
+        <div class="form-eyebrow">— Zahtev za rezervaciju</div>
+        <h3 class="form-title">Vaše <em>veče</em>, vaš <em>sto</em></h3>
+        <div class="field-row">
+          <div class="field"><label>Ime i prezime</label><input type="text" placeholder="Marko Petrović" required></div>
+          <div class="field"><label>Telefon</label><input type="tel" placeholder="+381 60 000 0000" required></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label>Datum</label><input type="date" required></div>
+          <div class="field"><label>Broj osoba</label>
+            <select required><option value="">Izaberite —</option><option>2 osobe</option><option>4 osobe</option><option>6 osoba</option><option>8 osoba</option><option>10+ osoba</option></select>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label>Tip stola</label>
+            <select><option>Lounge — standardni</option><option>Bar — visoki sto</option><option>VIP loža</option><option>Bottle service</option><option>Ceo deo prostora</option></select>
+          </div>
+          <div class="field"><label>Povod</label>
+            <select><option>Izlazak</option><option>Rođendan</option><option>Poslovno</option><option>Mlade dame / momci</option><option>Drugo</option></select>
+          </div>
+        </div>
+        <div class="field-row full">
+          <div class="field"><label>Poruka (opciono)</label><textarea placeholder="Posebni zahtevi, alergije, žurka koju ste odabrali..."></textarea></div>
+        </div>
+        <div class="submit-row">
+          <p class="note">Slanjem zahteva prihvatate našu politiku rezervacija. Za bržu potvrdu pozovite <a href="tel:063180566" style="color:var(--gold)">063 180 566</a>.</p>
+          <button type="submit" class="btn">Pošalji zahtev <span class="arr">→</span></button>
+        </div>
+        <div class="confirm" style="display:none;text-align:center;padding:24px 0">
+          <div style="font-family:var(--display);font-size:32px;color:var(--gold);margin-bottom:8px">Hvala — vaš zahtev je primljen.</div>
+          <p style="font-family:var(--serif);font-style:italic;color:var(--mute);font-size:18px">Kontaktiraćemo vas u roku od 60 minuta na ostavljeni broj telefona. Za hitne rezervacije pozovite 063 180 566.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="kontakt">
+  <div class="footer-grid">
+    <div class="foot-brand">
+      <div class="foot-mark">
+        <span class="foot-logo"><img src="assets/logo.jpg" alt=""></span>
+        <span class="foot-wm">KRALJ</span>
+      </div>
+      <p class="foot-tag">Lounge &amp; Bar od 2018. godine — palata noćnog života u srcu Kragujevca, gde se svako veče oblači u nešto svečano.</p>
+      <div class="foot-socials">
+        <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="#" aria-label="TikTok"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 4v12a3 3 0 1 1-3-3"/><path d="M15 4c0 3 2 5 5 5"/><path d="M15 4v8"/></svg></a>
+        <a href="#" aria-label="WhatsApp"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21l1.65-4.95A8 8 0 1 1 8 19.4z"/></svg></a>
+      </div>
+    </div>
+    <div class="foot-col">
+      <h5>Navigacija</h5>
+      <ul>
+        <li><a href="#parties">Žurke nedelje</a></li>
+        <li><a href="trenuci.html">Trenuci</a></li>
+        <li><a href="#prostor">Prostor</a></li>
+        <li><a href="#iskustvo">Iskustvo</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h5>Radno vreme</h5>
+      <div class="foot-hours">
+        <span class="d">Pon — Čet</span><span>18:00 — 01:00</span>
+        <span class="d">Pet — Sub</span><span>18:00 — 04:00</span>
+        <span class="d">Nedelja</span><span>18:00 — 02:00</span>
+      </div>
+    </div>
+    <div class="foot-col">
+      <h5>Kontakt</h5>
+      <ul>
+        <li>Knez Mihailova bb</li>
+        <li>34000 Kragujevac, Srbija</li>
+        <li><a href="tel:063180566">063 180 566</a></li>
+        <li><a href="mailto:rezervacije@kralj.rs">rezervacije@kralj.rs</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2018 — 2026 · Kralj Lounge &amp; Bar</span>
+    <span>Made with ♛ in Kragujevac</span>
+    <span>Privatnost · Uslovi</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
